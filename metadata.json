@@ -1,0 +1,6 @@
+{
+  "name": "无线体温监测与可穿戴监护应用",
+  "description": "无线体温监测与可穿戴监护在急诊ICU的应用学术展示与产品转化",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
